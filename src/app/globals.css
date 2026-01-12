@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-safe: #00FF41;
+  --color-danger: #FF3333;
+  --color-warning: #FFC300;
+  --bg-dark: #050505;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--color-safe);
+  font-family: 'Courier New', Courier, monospace;
+  /* JetBrains Mono fallback */
+}
+
+/* Tactical Utilities */
+.text-neon-green {
+  color: var(--color-safe);
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+.text-neon-red {
+  color: var(--color-danger);
+  text-shadow: 0 0 10px rgba(255, 51, 51, 0.5);
+}
+
+.text-neon-yellow {
+  color: var(--color-warning);
+  text-shadow: 0 0 10px rgba(255, 195, 0, 0.5);
+}
+
+.border-neon {
+  border-color: var(--color-safe);
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.2);
+}
+
+/* Scan Line Animation */
+.scan-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+  opacity: 0.5;
+  box-shadow: 0 0 15px currentColor;
+  animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  90% {
+    opacity: 1;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+/* CRT Flicker Effect */
+.crt-flicker {
+  animation: flicker 0.15s infinite;
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 0.97;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.98;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}

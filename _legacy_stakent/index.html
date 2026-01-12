@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stakent - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon"></div>
+                <h2>Stakent</h2>
+            </div>
+            
+            <div class="nav-section">
+                <a href="#" class="nav-item active">
+                    <span class="icon">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">account_balance_wallet</span>
+                    Assets
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">dns</span>
+                    Staking Providers
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">calculate</span>
+                    Calculator
+                </a>
+            </div>
+
+            <div class="nav-section mt-auto">
+                <div class="promo-card">
+                    <h4>Activate Super</h4>
+                    <p>Unlock all features</p>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="top-bar">
+                <div class="user-profile">
+                    <div class="avatar"></div>
+                    <div class="user-info">
+                        <span class="name">Ryan Crawford</span>
+                        <span class="badge">PRO</span>
+                    </div>
+                </div>
+                
+                <button class="btn btn-primary glow">
+                    Deposit <span class="lock-icon">🔒</span>
+                </button>
+
+                <div class="header-actions">
+                    <button class="icon-btn">notifications</button>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search...">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Grid -->
+            <main class="dashboard-grid">
+                <!-- Top Staking Assets -->
+                <section class="grid-full-width section-header">
+                    <h3>Top Staking Assets</h3>
+                    <div class="filters">
+                        <button class="filter-btn active">24H</button>
+                        <button class="filter-btn">Proof of Stake</button>
+                    </div>
+                </section>
+
+                <!-- Asset Cards -->
+                <div class="card asset-card">
+                    <div class="card-header">
+                        <div class="asset-icon eth"></div>
+                        <div class="asset-info">
+                            <h4>Ethereum</h4>
+                            <span class="ticker">ETH</span>
+                        </div>
+                        <span class="arrow-up">↗</span>
+                    </div>
+                    <div class="apy-highlight">
+                        <span class="label">Reward Rate</span>
+                        <span class="value">13.62%</span>
+                        <span class="change positive">▲ 6.25%</span>
+                    </div>
+                    <div class="chart-placeholder"></div>
+                </div>
+
+                <div class="card asset-card">
+                    <div class="card-header">
+                        <div class="asset-icon bnb"></div>
+                        <div class="asset-info">
+                            <h4>BNB Chain</h4>
+                            <span class="ticker">BNB</span>
+                        </div>
+                        <span class="arrow-up">↗</span>
+                    </div>
+                    <div class="apy-highlight">
+                        <span class="label">Reward Rate</span>
+                        <span class="value">12.72%</span>
+                        <span class="change positive">▲ 5.67%</span>
+                    </div>
+                    <div class="chart-placeholder"></div>
+                </div>
+
+                <div class="card asset-card">
+                    <div class="card-header">
+                        <div class="asset-icon matic"></div>
+                        <div class="asset-info">
+                            <h4>Polygon</h4>
+                            <span class="ticker">MATIC</span>
+                        </div>
+                        <span class="arrow-up">↗</span>
+                    </div>
+                    <div class="apy-highlight">
+                        <span class="label">Reward Rate</span>
+                        <span class="value">6.29%</span>
+                        <span class="change negative">▼ 1.89%</span>
+                    </div>
+                    <div class="chart-placeholder"></div>
+                </div>
+
+                <!-- Liquid Staking Promo -->
+                <div class="card promo-large">
+                    <div class="promo-content">
+                        <span class="tag">New</span>
+                        <h3>Liquid Staking Portfolio</h3>
+                        <p>An all-in-one portfolio that helps you make smarter investments.</p>
+                        <button class="btn btn-block btn-white">Connect with Wallet</button>
+                        <button class="btn btn-block btn-outline">Enter Wallet Address</button>
+                    </div>
+                </div>
+
+                <!-- Active Stakings Detail -->
+                <section class="grid-full-width active-staking-section card">
+                    <div class="section-top">
+                        <div class="staking-header">
+                            <h4>Stake Avalanche (AVAX)</h4>
+                            <span class="source-icon avax"></span>
+                        </div>
+                        <div class="actions">
+                            <button class="btn-sm">Upgrade</button>
+                            <button class="btn-sm outline">Unstake</button>
+                        </div>
+                    </div>
+                    
+                    <div class="staking-metrics">
+                        <div class="metric">
+                            <span class="label">Current Reward Balance</span>
+                            <span class="value-large">31.39686</span>
+                        </div>
+                        <div class="metric-chart">
+                            <span class="label">Investment Period</span>
+                            <!-- Visual placeholder for period slider -->
+                            <div class="period-slider"></div>
+                        </div>
+                    </div>
+
+                    <div class="metrics-row">
+                        <div class="stat-box">
+                            <span class="label">Staked Tokens Trend</span>
+                            <span class="value">-0.82%</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="label">Price</span>
+                            <span class="value">$41.99 <span class="negative">-1.09%</span></span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="label">Staking Ratio</span>
+                            <span class="value">60.6%</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="label">Reward Rate</span>
+                            <span class="value">2.23%</span>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
